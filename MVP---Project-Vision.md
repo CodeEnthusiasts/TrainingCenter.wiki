@@ -47,7 +47,7 @@ Użytkownik może tworzyć sesje treningowe wcześniej, i później w trakcie tr
 ### SEKCJA PLANU TRENINGOWEGO:
 Plan treningowy to odpowiedni układ sesji treningowych. Przykładowy plan składa się z 12 treningów, które występują np. co 3 dni. Taki plan to po prostu gotowy opis rzeczy które mamy do wykonania na najbliższy czas. Przykładowy plan treningowy wygląda następująco (Excel):
 
-https://www.vertex42.com/ExcelTemplates/weight-training-plan.html
+[Example training plan in Excel](https://res.cloudinary.com/dr6odau4r/image/upload/v1603344479/public/trening-example_ut1qpj.png)
 
 Mniej więcej ten sposób będzie wyglądał gotowy utworzony plan, oczywiście z innej oprawie. Dane jednak prezentują się podobnie (bez zdjęć, kluczowych elementów technicznych itd.)
  Plan treningowy posiada swoja datę początkowa i końcową, ma także opis i listę priorytetów – na czym chce skupić się użytkownik w danym planie.
