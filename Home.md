@@ -1,1 +1,1 @@
-Welcome to the TrainingCenter wiki!
+Get better insight about project -> Pages (Right side of monitor)
