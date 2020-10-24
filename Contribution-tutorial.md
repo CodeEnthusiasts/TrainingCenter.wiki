@@ -1,4 +1,9 @@
 ## What to do if you want to contribute?
+
+Here is the link to join to the Slack group : <br>
+
+[Slack](https://join.slack.com/t/codeenthusiastsgroup/shared_invite/zt-ia5ulo7l-INXycC4ZTQcqCERL0m4vBA)
+
 ### 1.	Take a look on project graphs and MVP (Minimum Valuable Product) to familiarize yourself with the project:
 
 [MVP](github.com/CodeEnthusiasts/TrainingCenter/wiki/MVP---Project-Vision)
