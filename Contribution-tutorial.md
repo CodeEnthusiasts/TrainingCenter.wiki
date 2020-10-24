@@ -1,6 +1,6 @@
 ## What to do if you want to contribute?
 
-Here is the link to join to the Slack group : <br>
+Here is the link to join to the Slack group (It was maintained in Polish language but we are switching to English) : <br>
 
 [Slack](https://join.slack.com/t/codeenthusiastsgroup/shared_invite/zt-ia5ulo7l-INXycC4ZTQcqCERL0m4vBA)
 
